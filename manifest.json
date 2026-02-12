@@ -1,0 +1,20 @@
+{
+  "name": "Animated Bar Chart",
+  "organization": "Gaurav Analytics",
+  "organizationUrl": "https://github.com",
+  "description": "Custom animated bar chart visualization for Looker Studio.",
+  "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Google_Data_Studio_logo.svg",
+  "packageUrl": "https://example.com/demo",
+  "privacyPolicyUrl": "https://example.com/privacy",
+  "termsOfServiceUrl": "https://example.com/terms",
+  "supportUrl": "https://github.com",
+  "devMode": false,
+  "components": [
+    {
+      "id": "animated-bar-chart",
+      "name": "Animated Bar Chart",
+      "description": "Smooth animated bar visualization.",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Google_Data_Studio_logo.svg"
+    }
+  ]
+}
